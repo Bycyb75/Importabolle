@@ -1,10 +1,10 @@
 {
-  "data": "25/12/2026",
-  "timestamp": "2026-12-25T22:43:23.063Z",
+  "data": "26/12/2026",
+  "timestamp": "2026-12-25T23:06:28.950Z",
   "categorie": {
     "A Quotidiani": {
       "bolla": {
-        "intestazione": "Bolla 25/12/2026 A 25/12/2026 A Venerdì",
+        "intestazione": "Bolla 26/12/2026 A 26/12/2026 A Sabato",
         "numeroTitoli": 0,
         "copieTotali": 0,
         "valoreTotaleLordo": 0,
@@ -12,7 +12,7 @@
         "items": []
       },
       "resa": {
-        "intestazione": "Resa25/12/2026 A 25/12/2026 A Venerdì",
+        "intestazione": "Resa26/12/2026 A 26/12/2026 A Sabato",
         "numeroTitoli": 0,
         "copieForniteTotali": 0,
         "copieReseTotali": 0,
@@ -22,7 +22,7 @@
     },
     "C Mista": {
       "bolla": {
-        "intestazione": "Bolla 25/12/2026 C 25/12/2026 C Venerdì",
+        "intestazione": "Bolla 26/12/2026 C 26/12/2026 C Sabato",
         "numeroTitoli": 0,
         "copieTotali": 0,
         "valoreTotaleLordo": 0,
@@ -30,7 +30,7 @@
         "items": []
       },
       "resa": {
-        "intestazione": "Resa25/12/2026 C 25/12/2026 C Venerdì",
+        "intestazione": "Resa26/12/2026 C 26/12/2026 C Sabato",
         "numeroTitoli": 0,
         "copieForniteTotali": 0,
         "copieReseTotali": 0,

@@ -1,8 +1,50 @@
 {
   "runs": [
     {
+      "data": "26/12/2026",
+      "timestamp": "2026-12-25T23:06:28.950Z",
+      "categorie": {
+        "A Quotidiani": {
+          "bolla": {
+            "intestazione": "Bolla 26/12/2026 A 26/12/2026 A Sabato",
+            "numeroTitoli": 0,
+            "copieTotali": 0,
+            "valoreTotaleLordo": 0,
+            "valoreTotaleNetto": 0,
+            "items": []
+          },
+          "resa": {
+            "intestazione": "Resa26/12/2026 A 26/12/2026 A Sabato",
+            "numeroTitoli": 0,
+            "copieForniteTotali": 0,
+            "copieReseTotali": 0,
+            "valoreResoNetto": 0,
+            "items": []
+          }
+        },
+        "C Mista": {
+          "bolla": {
+            "intestazione": "Bolla 26/12/2026 C 26/12/2026 C Sabato",
+            "numeroTitoli": 0,
+            "copieTotali": 0,
+            "valoreTotaleLordo": 0,
+            "valoreTotaleNetto": 0,
+            "items": []
+          },
+          "resa": {
+            "intestazione": "Resa26/12/2026 C 26/12/2026 C Sabato",
+            "numeroTitoli": 0,
+            "copieForniteTotali": 0,
+            "copieReseTotali": 0,
+            "valoreResoNetto": 0,
+            "items": []
+          }
+        }
+      }
+    },
+    {
       "data": "25/12/2026",
-      "timestamp": "2026-12-25T22:43:23.063Z",
+      "timestamp": "2026-12-25T23:06:27.577Z",
       "categorie": {
         "A Quotidiani": {
           "bolla": {
