@@ -1,10 +1,10 @@
 {
-  "data": "26/12/2026",
-  "timestamp": "2026-12-26T22:43:23.102Z",
+  "data": "27/12/2026",
+  "timestamp": "2026-12-26T23:06:06.346Z",
   "categorie": {
     "A Quotidiani": {
       "bolla": {
-        "intestazione": "Bolla 26/12/2026 A 26/12/2026 A Sabato",
+        "intestazione": "Bolla 27/12/2026 A 27/12/2026 A Domenica",
         "numeroTitoli": 0,
         "copieTotali": 0,
         "valoreTotaleLordo": 0,
@@ -12,17 +12,31 @@
         "items": []
       },
       "resa": {
-        "intestazione": "Resa26/12/2026 A 26/12/2026 A Sabato",
-        "numeroTitoli": 0,
-        "copieForniteTotali": 0,
+        "intestazione": "Resa27/12/2026 A 27/12/2026 A Domenica",
+        "numeroTitoli": 1,
+        "copieForniteTotali": 2,
         "copieReseTotali": 0,
         "valoreResoNetto": 0,
-        "items": []
+        "items": [
+          {
+            "titolo": "ROBINSON",
+            "codiceProdotto": "2024521",
+            "codiceTestataFieg": "60524",
+            "codiceTestataInterno": "12944",
+            "dataUscita": "20/12/2026",
+            "prezzoLordo": 1.5,
+            "prezzoNetto": 1.2147,
+            "copieFornite": 2,
+            "copieDichiarateResa": null,
+            "copieRiscontrate": 0,
+            "differenza": "0"
+          }
+        ]
       }
     },
     "C Mista": {
       "bolla": {
-        "intestazione": "Bolla 26/12/2026 C 26/12/2026 C Sabato",
+        "intestazione": "Bolla 27/12/2026 C 27/12/2026 C Domenica",
         "numeroTitoli": 0,
         "copieTotali": 0,
         "valoreTotaleLordo": 0,
@@ -30,7 +44,7 @@
         "items": []
       },
       "resa": {
-        "intestazione": "Resa26/12/2026 C 26/12/2026 C Sabato",
+        "intestazione": "Resa27/12/2026 C 27/12/2026 C Domenica",
         "numeroTitoli": 0,
         "copieForniteTotali": 0,
         "copieReseTotali": 0,
