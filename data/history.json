@@ -2699,7 +2699,7 @@
     },
     {
       "data": "27/12/2026",
-      "timestamp": "2026-12-29T13:24:17.137Z",
+      "timestamp": "2026-12-29T13:43:19.413Z",
       "categorie": {
         "A Quotidiani": {
           "bolla": {
@@ -2743,7 +2743,7 @@
             "items": []
           },
           "resa": {
-            "intestazione": "Resa27/12/2026 C 29/12/2026 A Martedì",
+            "intestazione": "Resa27/12/2026 C 27/12/2026 C Domenica",
             "numeroTitoli": 0,
             "copieForniteTotali": 0,
             "copieReseTotali": 0,
@@ -2755,7 +2755,7 @@
     },
     {
       "data": "26/12/2026",
-      "timestamp": "2026-12-29T13:24:14.241Z",
+      "timestamp": "2026-12-29T13:43:16.419Z",
       "categorie": {
         "A Quotidiani": {
           "bolla": {
@@ -2797,7 +2797,7 @@
     },
     {
       "data": "25/12/2026",
-      "timestamp": "2026-12-29T13:24:12.124Z",
+      "timestamp": "2026-12-29T13:43:14.053Z",
       "categorie": {
         "A Quotidiani": {
           "bolla": {
