@@ -4300,7 +4300,7 @@
     },
     {
       "data": "27/12/2026",
-      "timestamp": "2026-12-30T09:43:42.667Z",
+      "timestamp": "2026-12-30T10:07:44.182Z",
       "categorie": {
         "A Quotidiani": {
           "bolla": {
@@ -4312,7 +4312,7 @@
             "items": []
           },
           "resa": {
-            "intestazione": "Resa27/12/2026 A 30/12/2026 C Mercoledì",
+            "intestazione": "Resa27/12/2026 A 27/12/2026 A Domenica",
             "numeroTitoli": 1,
             "copieForniteTotali": 2,
             "copieReseTotali": 0,
@@ -4356,7 +4356,7 @@
     },
     {
       "data": "26/12/2026",
-      "timestamp": "2026-12-30T09:43:39.217Z",
+      "timestamp": "2026-12-30T10:07:40.683Z",
       "categorie": {
         "A Quotidiani": {
           "bolla": {
@@ -4386,7 +4386,7 @@
             "items": []
           },
           "resa": {
-            "intestazione": "Resa26/12/2026 C 30/12/2026 C Mercoledì",
+            "intestazione": "Resa26/12/2026 C 26/12/2026 C Sabato",
             "numeroTitoli": 0,
             "copieForniteTotali": 0,
             "copieReseTotali": 0,
@@ -4398,7 +4398,7 @@
     },
     {
       "data": "25/12/2026",
-      "timestamp": "2026-12-30T09:43:36.988Z",
+      "timestamp": "2026-12-30T10:07:39.108Z",
       "categorie": {
         "A Quotidiani": {
           "bolla": {
