@@ -1,0 +1,42 @@
+{
+  "data": "01/01/2027",
+  "timestamp": "2026-12-31T23:06:30.782Z",
+  "categorie": {
+    "A Quotidiani": {
+      "bolla": {
+        "intestazione": "Bolla 01/01/2027 A 01/01/2027 A Venerdì",
+        "numeroTitoli": 0,
+        "copieTotali": 0,
+        "valoreTotaleLordo": 0,
+        "valoreTotaleNetto": 0,
+        "items": []
+      },
+      "resa": {
+        "intestazione": "Resa01/01/2027 A 01/01/2027 A Venerdì",
+        "numeroTitoli": 0,
+        "copieForniteTotali": 0,
+        "copieReseTotali": 0,
+        "valoreResoNetto": 0,
+        "items": []
+      }
+    },
+    "C Mista": {
+      "bolla": {
+        "intestazione": "Bolla 01/01/2027 C 01/01/2027 C Venerdì",
+        "numeroTitoli": 0,
+        "copieTotali": 0,
+        "valoreTotaleLordo": 0,
+        "valoreTotaleNetto": 0,
+        "items": []
+      },
+      "resa": {
+        "intestazione": "Resa01/01/2027 C 01/01/2027 C Venerdì",
+        "numeroTitoli": 0,
+        "copieForniteTotali": 0,
+        "copieReseTotali": 0,
+        "valoreResoNetto": 0,
+        "items": []
+      }
+    }
+  }
+}

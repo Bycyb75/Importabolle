@@ -1,6 +1,48 @@
 {
   "runs": [
     {
+      "data": "01/01/2027",
+      "timestamp": "2026-12-31T23:06:30.782Z",
+      "categorie": {
+        "A Quotidiani": {
+          "bolla": {
+            "intestazione": "Bolla 01/01/2027 A 01/01/2027 A Venerdì",
+            "numeroTitoli": 0,
+            "copieTotali": 0,
+            "valoreTotaleLordo": 0,
+            "valoreTotaleNetto": 0,
+            "items": []
+          },
+          "resa": {
+            "intestazione": "Resa01/01/2027 A 01/01/2027 A Venerdì",
+            "numeroTitoli": 0,
+            "copieForniteTotali": 0,
+            "copieReseTotali": 0,
+            "valoreResoNetto": 0,
+            "items": []
+          }
+        },
+        "C Mista": {
+          "bolla": {
+            "intestazione": "Bolla 01/01/2027 C 01/01/2027 C Venerdì",
+            "numeroTitoli": 0,
+            "copieTotali": 0,
+            "valoreTotaleLordo": 0,
+            "valoreTotaleNetto": 0,
+            "items": []
+          },
+          "resa": {
+            "intestazione": "Resa01/01/2027 C 01/01/2027 C Venerdì",
+            "numeroTitoli": 0,
+            "copieForniteTotali": 0,
+            "copieReseTotali": 0,
+            "valoreResoNetto": 0,
+            "items": []
+          }
+        }
+      }
+    },
+    {
       "data": "31/12/2026",
       "timestamp": "2026-12-31T03:27:29.575Z",
       "categorie": {
@@ -5834,7 +5876,7 @@
     },
     {
       "data": "27/12/2026",
-      "timestamp": "2026-12-31T22:43:23.683Z",
+      "timestamp": "2026-12-31T23:06:29.782Z",
       "categorie": {
         "A Quotidiani": {
           "bolla": {
@@ -5890,7 +5932,7 @@
     },
     {
       "data": "26/12/2026",
-      "timestamp": "2026-12-31T22:43:22.305Z",
+      "timestamp": "2026-12-31T23:06:28.523Z",
       "categorie": {
         "A Quotidiani": {
           "bolla": {
